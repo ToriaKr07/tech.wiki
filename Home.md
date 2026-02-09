@@ -1,0 +1,2 @@
+Welcome to the tech wiki!
+Ik heb ervoor gekozen om geen licentie toe te voegen aangezien er het volgende staat: "If you find software that doesn’t have a license, that generally means you have no permission from the creators of the software to use, modify, or share the software." En ik wil liever niet dat anderen mijn code gebruiken.
